@@ -1,0 +1,11 @@
+{
+    "name": "senati/tecnosoluciones-proyectos",
+    "description": "Sistema Web de Gestión de Clientes y Proyectos con PHP, MySQL, PDO y MVC.",
+    "type": "project",
+    "require": {
+        "php": ">=8.0"
+    },
+    "autoload": {
+        "psr-4": {}
+    }
+}
